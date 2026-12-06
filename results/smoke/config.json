@@ -1,0 +1,54 @@
+{
+  "epochs": 2,
+  "seeds": [
+    11,
+    23
+  ],
+  "image_size": 64,
+  "batch_size": 32,
+  "threads": 4,
+  "dataset": {
+    "kind": "procedural_smoke",
+    "name": "Geometric diagnostic fixtures",
+    "seed": 704,
+    "groups": 48,
+    "rights_note": "Generated geometric shapes; no photographs or real identities",
+    "warning": "NOT REAL DEEPFAKES. Metrics establish pipeline execution only.",
+    "split_policy": "disjoint generated shape groups; paired labels remain together"
+  },
+  "protocol": "PROTOCOL.md",
+  "python": "3.11.4 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 13:38:37) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.0.1+cpu",
+  "numpy": "2.4.2",
+  "sklearn": "1.8.0",
+  "evaluation_unit": "clip: mean frame logit",
+  "conditions": [
+    "clean",
+    "jpeg45",
+    "jpeg20",
+    "resize50",
+    "blur1"
+  ],
+  "training_augmentations": [
+    "clean",
+    "jpeg45",
+    "resize50",
+    "horizontal flip"
+  ],
+  "cpu_only": true,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "source_sha256": {
+    "deepfake_lab/__init__.py": "1814a052c907130fbd4f682b453b3a407725e98d4175208810b1955ce027ece3",
+    "deepfake_lab/__main__.py": "edf4ac679eef4d42b8bb6ba9670a64d8ec50e5b55e51c5017ab88721c42feb9f",
+    "deepfake_lab/data.py": "cafc3e7c3c0dbcd4850e3bc6de88a18312f0d7c50fa525197ca8ecd673b86c3a",
+    "deepfake_lab/experiment.py": "50db79d4d9bcdc39d27491efeba7e98673c3b9b68223946ac1ff91b938f8dd3d",
+    "deepfake_lab/ffpp.py": "3d16926e67ac85f9af9c513d5eda4a3c830c122a1016d7cfd3f9027b12f8f694",
+    "deepfake_lab/inference.py": "89b447f4a054ae0463e6757f1e75548de7ddc1fc822bfc295ea6b004bbc36255",
+    "deepfake_lab/metrics.py": "c3330adffa981ebae7adfaceca2c26db129e899f1b3b6f62cd408805371354b3",
+    "deepfake_lab/models.py": "a1e4384f31a66f18e3e221d355aca32c7883c7bce2637396564f3824a7b34cb5",
+    "deepfake_lab/prepare.py": "a2243adf291a0cdf3c351a6752f704de3296ae050512dabd07b49c17873034ef",
+    "PROTOCOL.md": "7d0a9c060b8e3c4cfc503e90873ac9d90bf4c023af307e5786ffce4b2991b961"
+  }
+}

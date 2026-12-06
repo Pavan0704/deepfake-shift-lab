@@ -1,0 +1,4 @@
+path,label,clip_id,group_id,split,source,method,origin_ids,identity_ids
+videos/original_001.mp4,0,example:original:001,example:component:001_002,train,example_dataset,original,"[""example:origin:001""]",[]
+videos/original_002.mp4,0,example:original:002,example:component:001_002,train,example_dataset,original,"[""example:origin:002""]",[]
+videos/fake_001_002.mp4,1,example:fake:001_002,example:component:001_002,train,example_dataset,face_swap,"[""example:origin:001"", ""example:origin:002""]",[]

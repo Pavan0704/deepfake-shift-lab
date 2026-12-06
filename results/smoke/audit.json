@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "train": {
+      "frames": 112,
+      "clips": 56,
+      "groups": 28,
+      "clip_labels": {
+        "0": 28,
+        "1": 28
+      }
+    },
+    "val": {
+      "frames": 32,
+      "clips": 16,
+      "groups": 8,
+      "clip_labels": {
+        "0": 8,
+        "1": 8
+      }
+    },
+    "cal": {
+      "frames": 16,
+      "clips": 8,
+      "groups": 4,
+      "clip_labels": {
+        "0": 4,
+        "1": 4
+      }
+    },
+    "test": {
+      "frames": 32,
+      "clips": 16,
+      "groups": 8,
+      "clip_labels": {
+        "0": 8,
+        "1": 8
+      }
+    }
+  },
+  "manifest_and_pixels_sha256": "ee9022a9afe77306f99280f322c9e30e817c9aded9c282119180ce1349200840",
+  "identity_metadata_fraction": 1.0,
+  "single_label_sources": [],
+  "checks": [
+    "explicit splits",
+    "dependency groups",
+    "supplied origins and identities",
+    "consistent clip metadata",
+    "unique decoded pixels"
+  ],
+  "limitations": [
+    "No automatic identity recognition or near-duplicate search",
+    "Correct source/donor metadata remains the preparer's responsibility"
+  ]
+}

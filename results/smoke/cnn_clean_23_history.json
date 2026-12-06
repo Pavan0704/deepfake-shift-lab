@@ -1,0 +1,17 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "training_weighted_bce": 0.713926545211247,
+      "validation_clip_auc": 0.53125
+    },
+    {
+      "epoch": 2,
+      "training_weighted_bce": 0.6994214057922363,
+      "validation_clip_auc": 0.5
+    }
+  ],
+  "selected_epoch": 1,
+  "selection_split": "val",
+  "selection_metric": "clip ROC-AUC"
+}

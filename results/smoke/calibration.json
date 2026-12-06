@@ -1,0 +1,56 @@
+{
+  "training_prior_0": {
+    "temperature": 19.99989893560604,
+    "decision_threshold": 0.5,
+    "reject_below": 0.5,
+    "target_calibration_coverage": 0.8,
+    "calibration_clips": 8,
+    "fit_split": "cal",
+    "note": "Softmax/sigmoid confidence is not a verified authenticity probability"
+  },
+  "frequency_logistic_0": {
+    "temperature": 0.05000027334026524,
+    "decision_threshold": 1.0,
+    "reject_below": 1.0,
+    "target_calibration_coverage": 0.8,
+    "calibration_clips": 8,
+    "fit_split": "cal",
+    "note": "Softmax/sigmoid confidence is not a verified authenticity probability"
+  },
+  "cnn_clean_11": {
+    "temperature": 19.999931913152288,
+    "decision_threshold": 0.5010878273597523,
+    "reject_below": 0.5010878273597523,
+    "target_calibration_coverage": 0.8,
+    "calibration_clips": 8,
+    "fit_split": "cal",
+    "note": "Softmax/sigmoid confidence is not a verified authenticity probability"
+  },
+  "cnn_clean_23": {
+    "temperature": 19.999925446594112,
+    "decision_threshold": 0.4971103014240627,
+    "reject_below": 0.5028898781296012,
+    "target_calibration_coverage": 0.8,
+    "calibration_clips": 8,
+    "fit_split": "cal",
+    "note": "Softmax/sigmoid confidence is not a verified authenticity probability"
+  },
+  "cnn_augmented_11": {
+    "temperature": 19.999931639589445,
+    "decision_threshold": 0.5012144891476841,
+    "reject_below": 0.5012144891476841,
+    "target_calibration_coverage": 0.8,
+    "calibration_clips": 8,
+    "fit_split": "cal",
+    "note": "Softmax/sigmoid confidence is not a verified authenticity probability"
+  },
+  "cnn_augmented_23": {
+    "temperature": 19.999927433172655,
+    "decision_threshold": 0.49702235981532616,
+    "reject_below": 0.5029784088738463,
+    "target_calibration_coverage": 0.8,
+    "calibration_clips": 8,
+    "fit_split": "cal",
+    "note": "Softmax/sigmoid confidence is not a verified authenticity probability"
+  }
+}
